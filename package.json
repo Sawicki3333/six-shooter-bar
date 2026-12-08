@@ -1,0 +1,15 @@
+{
+  "name": "six-shooter-bar",
+  "version": "1.0.0",
+  "description": "Chińczyk 3D online w przeglądarce: własny silnik WebGL2 i serwer WebSocket w Node.js bez zależności.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Hubert Sawicki (https://sawickipraca.pl)",
+  "homepage": "https://sixshooterbar.pl"
+}
